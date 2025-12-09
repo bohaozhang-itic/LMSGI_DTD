@@ -1,0 +1,9 @@
+<!ELEMENT joc (titol, companyia, plataforma, anyLlangament, personatges)>
+<!ELEMENT titol (#PCDATA)>
+<!ELEMENT companyia (#PCDATA)>
+<!ELEMENT plataforma (#PCDATA)>
+<!ELEMENT anyLlangament (#PCDATA)>
+<!ELEMENT personatges (personatge+)>
+<!ELEMENT personatge (nom, rol)>
+<!ELEMENT nom (#PCDATA)>
+<!ELEMENT rol (#PCDATA)>

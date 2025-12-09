@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE catalog_musica SYSTEM "catalog_musica.dtd">
+<catalog_musica>
+    
+    <llista_artistes>
+        
+        <artista id="a1">
+            <nom>Radiohead</nom>
+            <país>Regne Unit</país>
+            <genere>Rock Alternatiu</genere>
+        </artista>
+        
+        <artista id="a2">
+            <nom>Daft Punk</nom>
+            <genere>House/Electrònica</genere>
+        </artista>
+        
+        <artista id="a3">
+            <nom>Rosalía</nom>
+            <país>Espanya</país>
+        </artista>
+        
+        <artista id="a4">
+            <nom>Björk</nom>
+        </artista>
+        
+    </llista_artistes>
+    
+    <llista_albumes>
+        
+        <album id="al1">
+            <titol>OK Computer</titol>
+            <any>1997</any>
+            <artistes>
+                <artista_ref ref="a1"/>  
+            </artistes>
+        </album>
+        
+        <album id="al2">
+            <titol>Discovery</titol>
+            <any>2001</any>
+            <artistes>
+                <artista_ref ref="a2"/>  
+            </artistes>
+        </album>
+        
+        <album id="al3">
+            <titol>Col·laboracions Especials</titol>
+            <any>2023</any>
+            <artistes>
+                <artista_ref ref="a1"/> 
+                <artista_ref ref="a2"/> 
+                <artista_ref ref="a3"/>  
+            </artistes>
+        </album>
+        
+    </llista_albumes>
+    
+    <llista_recomanacions_albumes>
+        <recomanacio ref="al1"/>  
+        <recomanacio ref="al2"/> 
+        <recomanacio ref="al3"/>  
+    </llista_recomanacions_albumes>
+    
+</catalog_musica>

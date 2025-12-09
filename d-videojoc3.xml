@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE joc SYSTEM "d-videojoc3.dtd">
+<joc>
+    <title>The Legend of Zelda: Breath of the Wild</title>
+    <companyia>Nintendo</companyia>
+    <plataforma>Nintendo Switch</plataforma>
+    <anyLlangament>2017</anyLlangament>
+    <modesJoc>
+        <mode principal="s1">Món obert</mode>
+        <mode principal="no">Santuari</mode>
+        <mode principal="no">Combat contra caps</mode>
+    </modesJoc>
+    <personatges>
+        <personatge tipus="heroi" jugable="si">
+            <nom>Link</nom>
+        </personatge>
+        <personatge tipus="princesa" jugable="no">
+            <nom>Zelda</nom>
+        </personatge>
+        <personatge tipus="antagonista" jugable="no">
+            <nom>Ganon</nom>
+        </personatge>
+    </personatges>
+    <regions>
+        <regio clima="fred">
+            <nom>Hebra</nom>
+        </regio>
+        <regio clima="calid">
+            <nom>Gerudo</nom>
+        </regio>
+        <regio clima="neutre">
+            <nom>Centre d'Hyrule</nom>
+            <nota>Zona amb molts guardians.</nota>
+        </regio>
+    </regions>
+</joc>

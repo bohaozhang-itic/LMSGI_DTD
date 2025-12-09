@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE joc SYSTEM "b-videojoc.dtd">
+<joc>
+    <titol>Final Fantasy VII</titol>
+    <companyia>Square Enix</companyia>
+    <plataforma>PlayStation</plataforma>
+    <anyLlangament>1997</anyLlangament>
+    <personatges>
+        <personatge>
+            <nom>Cloud Strike</nom>
+            <rol>Protagonista</rol>
+        </personatge>
+        <personatge>
+            <nom>Tifa Lockhart</nom>
+            <rol>Suport</rol>
+        </personatge>
+        <personatge>
+            <nom>Sephiroth</nom>
+            <rol>Antagonista</rol>
+        </personatge>
+    </personatges>  
+</joc>

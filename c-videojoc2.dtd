@@ -1,0 +1,16 @@
+<!ELEMENT joc (titol, companyia, plataforma, anyLlangament, personatges, nivells)>
+<!ELEMENT titol (#PCDATA)>
+<!ELEMENT companyia (#PCDATA)>
+<!ELEMENT plataforma (#PCDATA)>
+<!ELEMENT anyLlangament (#PCDATA)>
+
+<!ELEMENT personatges (personatge+)>
+<!ELEMENT personatge (nom)>
+<!ATTLIST personatge tipus CDATA #REQUIRED>
+
+<!ELEMENT nivells (nivell+)>
+<!ELEMENT nivell (nom)>
+<!ATTLIST nivell dificultat CDATA #REQUIRED>
+
+<!ELEMENT nom (#PCDATA)>
+
